@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spritzer Eco-Loop | Sip. Return. Reborn.</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <span class="logo-dot"></span>
+                Spritzer <span class="logo-light">Eco-Loop</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#benefits">Benefits</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#dropoff">Drop-Offs</a>
+                <button class="btn btn-primary btn-sm" id="navPledgeBtn">Take the Pledge</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">100% Recycled rPET</span>
+                <h1>Sip. Return.<br /><span class="gradient-text">Reborn.</span></h1>
+                <p class="hero-subtitle">
+                    Meet the new <strong>Spritzer Eco-Loop</strong> bottle. Same crisp natural mineral water in a
+                    lighter, 100% circular bottle designed to live again and again.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="heroPledgeBtn">Take the Eco Pledge</button>
+                    <a href="#dropoff" class="btn btn-outline">Find a Drop-Off</a>
+                </div>
+
+                <div class="impact-counter">
+                    <div class="counter-label">Bottles Saved Today</div>
+                    <div class="counter-value" id="bottleCounter">12,480</div>
+                    <div class="counter-sub">and counting across Malaysia</div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="glow-ring"></div>
+                <!-- Replace src with your actual Spritzer bottle PNG filename -->
+                <img src="botol.png" alt="Spritzer Eco-Loop 100% rPET Bottle" class="hero-bottle"
+                    onerror="this.style.display='none'; document.getElementById('bottlePlaceholder').style.display='flex';" />
+                <div id="bottlePlaceholder" class="bottle-placeholder">
+                    <span>Place <code>bottle.png</code> here</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Benefits Section -->
+    <section id="benefits" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Eco-Loop?</h2>
+                <p>Tap a benefit to explore what makes this bottle different.</p>
+            </div>
+
+            <div class="benefits-tabs" role="tablist">
+                <button class="tab-btn active" data-tab="rpet">01. 100% rPET</button>
+                <button class="tab-btn" data-tab="lightweight">02. Lightweight Design</button>
+                <button class="tab-btn" data-tab="scan">03. Scan &amp; Return</button>
+            </div>
+
+            <div class="benefit-panel active" id="panel-rpet">
+                <div class="panel-card">
+                    <div class="panel-stat">100%</div>
+                    <h3>Recycled Plastic (rPET)</h3>
+                    <p>
+                        No new virgin plastic created. Every Eco-Loop bottle is crafted from previously used PET
+                        bottles—cleaned, flaked, melted into pellets, and reborn into a crystal-clear bottle.
+                    </p>
+                </div>
+            </div>
+
+            <div class="benefit-panel" id="panel-lightweight">
+                <div class="panel-card">
+                    <div class="panel-stat">-20%</div>
+                    <h3>Lighter &amp; Easy to Crush</h3>
+                    <p>
+                        Engineered with 20% less plastic weight without losing durability. Easy to twist and crush when
+                        empty so it takes up less space in recycling bins.
+                    </p>
+                </div>
+            </div>
+
+            <div class="benefit-panel" id="panel-scan">
+                <div class="panel-card">
+                    <div class="panel-stat">QR</div>
+                    <h3>Scan to Close the Loop</h3>
+                    <p>
+                        Scan the QR code right on the label to locate your nearest reverse vending machine or drop-off
+                        kiosk and track your personal recycling impact.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-Step Circular Process -->
+    <section id="how-it-works" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Circular Journey</h2>
+                <p>Every bottle returned becomes a brand-new bottle in weeks.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h3>Crushed Bottles</h3>
+                    <p>Empty bottles collected from Eco-Loop drop-off kiosks.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h3>Plastic Flakes</h3>
+                    <p>Sanitized and shredded into clean, clear PET flakes.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h3>rPET Pellets</h3>
+                    <p>Melted and refined into food-grade recycled resin pellets.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">4</div>
+                    <h3>Reborn Bottle</h3>
+                    <p>Blow-molded back into a fresh Spritzer Eco-Loop bottle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Drop-Off Locations -->
+    <section id="dropoff" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Find a Drop-Off Kiosk</h2>
+                <p>Select your area to find a Spritzer Eco-Loop return point near you.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-region="all">All Locations</button>
+                <button class="filter-btn" data-region="north">Northern</button>
+                <button class="filter-btn" data-region="central">Central</button>
+                <button class="filter-btn" data-region="south">Southern</button>
+            </div>
+
+            <div class="locations-grid" id="locationsGrid">
+                <!-- Populated by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p><strong>Spritzer Eco-Loop</strong> — Sip. Return. Reborn.</p>
+            <p class="footer-note">&copy; 2026 Eco-Loop Campaign Concept. Made for circular hydration.</p>
+        </div>
+    </footer>
+
+    <!-- Pledge Modal -->
+    <div class="modal-overlay" id="pledgeModal" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+            <div id="pledgeFormView">
+                <span class="badge">Join the Movement</span>
+                <h2>Take the Eco Pledge</h2>
+                <p>Commit to returning your empty bottles and unlock a reward for your next Eco-Loop purchase.</p>
+                <form id="pledgeForm">
+                    <input type="text" id="pledgeName" placeholder="Your Name" required />
+                    <input type="email" id="pledgeEmail" placeholder="Your Email" required />
+                    <button type="submit" class="btn btn-primary btn-full">I Pledge to Recycle</button>
+                </form>
+            </div>
+
+            <div id="pledgeSuccessView" class="hidden">
+                <div class="success-icon">✓</div>
+                <h2>Thank You, <span id="userNameDisplay">Friend</span>!</h2>
+                <p>Your pledge is recorded. Use the code below for your next Spritzer Eco-Loop bottle:</p>
+                <div class="voucher-box">
+                    <span>10% OFF VOUCHER</span>
+                    <strong>ECOLOOP10</strong>
+                </div>
+                <button class="btn btn-outline btn-full" id="doneModalBtn">Back to Site</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
